@@ -7,162 +7,6 @@
  "verified": null,
  "derived": false,
  "variant_of": null,
- "pins": [
-  {
-   "pin": "1",
-   "signal": "SUMMING INPUT",
-   "kind": "in",
-   "pair": "A1",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "8",
-   "signal": "INSERT SEND",
-   "kind": "out",
-   "pair": "B1",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "14",
-   "signal": "INSERT SEND",
-   "kind": "out",
-   "pair": "B1",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "15",
-   "signal": "DIRECT OUT",
-   "kind": "out",
-   "pair": "A4",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "17",
-   "signal": "METER OUT",
-   "kind": "out",
-   "pair": "A3",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "19",
-   "signal": "-25 V",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "20",
-   "signal": "COMMON",
-   "kind": "ground",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "21",
-   "signal": "+25 V",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "22",
-   "signal": "CHASSIS",
-   "kind": "ground",
-   "pair": null,
-   "polarity": null,
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "A",
-   "signal": "SUMMING INPUT",
-   "kind": "in",
-   "pair": "A1",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "J",
-   "signal": "INSERT RETURN",
-   "kind": "in",
-   "pair": "B2",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "R",
-   "signal": "INSERT RETURN",
-   "kind": "in",
-   "pair": "B2",
-   "polarity": "+",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "S",
-   "signal": "DIRECT OUT",
-   "kind": "out",
-   "pair": "A4",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  },
-  {
-   "pin": "T",
-   "signal": "METER OUT",
-   "kind": "out",
-   "pair": "A3",
-   "polarity": "-",
-   "confidence": "high",
-   "read_from": "rto-144",
-   "file": "Engineering/RTO-144/M473/M473.rto144.json",
-   "page": 1
-  }
- ],
  "straps": [
   {
    "function": "24V Jumper",
@@ -211,5 +55,146 @@
  ],
  "sources": [
   "Engineering/RTO-144/M473/M473.rto144.json"
- ]
+ ],
+ "pins": [
+  {
+   "connector": "P2",
+   "pin": "1",
+   "signal": "Summing Input",
+   "kind": "in",
+   "port": "A1",
+   "polarity": "+"
+  },
+  {
+   "connector": "P2",
+   "pin": "8",
+   "signal": "Insert Send",
+   "kind": "insert_send",
+   "port": "B1",
+   "polarity": "-"
+  },
+  {
+   "connector": "P2",
+   "pin": "14",
+   "signal": "Insert Send",
+   "kind": "insert_send",
+   "port": "B1",
+   "polarity": "+"
+  },
+  {
+   "connector": "P2",
+   "pin": "15",
+   "signal": "Direct Out",
+   "kind": "out",
+   "port": "A4",
+   "polarity": "+"
+  },
+  {
+   "connector": "P2",
+   "pin": "17",
+   "signal": "Meter Out",
+   "kind": "out",
+   "port": "A3",
+   "polarity": "+"
+  },
+  {
+   "connector": "P2",
+   "pin": "18",
+   "signal": "JMP.20.18",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "19",
+   "signal": "VEE-AUDIO -25 V",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "20",
+   "signal": "COMMON",
+   "kind": "ground",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "21",
+   "signal": "VCC-AUDIO +25 V",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "22",
+   "signal": "CHASSIS",
+   "kind": "shield",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "A",
+   "signal": "Summing Input",
+   "kind": "in",
+   "port": "A1",
+   "polarity": "-"
+  },
+  {
+   "connector": "P2",
+   "pin": "J",
+   "signal": "Insert Return",
+   "kind": "insert_return",
+   "port": "B2",
+   "polarity": "-"
+  },
+  {
+   "connector": "P2",
+   "pin": "R",
+   "signal": "Insert Return",
+   "kind": "insert_return",
+   "port": "B2",
+   "polarity": "+"
+  },
+  {
+   "connector": "P2",
+   "pin": "S",
+   "signal": "Direct Out",
+   "kind": "out",
+   "port": "A4",
+   "polarity": "-"
+  },
+  {
+   "connector": "P2",
+   "pin": "T",
+   "signal": "Meter Out",
+   "kind": "out",
+   "port": "A3",
+   "polarity": "-"
+  },
+  {
+   "connector": "P2",
+   "pin": "Y",
+   "signal": "JMP.Y.21",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "P2",
+   "pin": "Z",
+   "signal": "JMP.Z.Y",
+   "kind": "strap",
+   "port": null,
+   "polarity": null
+  }
+ ],
+ "built_from": {
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M473/M473.rto144.json"
+ }
 }
