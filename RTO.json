@@ -54,7 +54,7 @@
   }
  ],
  "sources": [
-  "Engineering/RTO-144/M473/M473.rto144.json"
+  "WBSps.ca/Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M473-Submaster-Module/PINOUTS/M473.rto144.json"
  ],
  "pins": [
   {
@@ -195,6 +195,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M473/M473.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M473-Submaster-Module/PINOUTS/M473.rto144.json"
  }
 }
