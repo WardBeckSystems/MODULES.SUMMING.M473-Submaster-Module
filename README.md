@@ -16,6 +16,8 @@ Ward-Beck Systems M473, 1977|10. Wiki page: [M473 on WBSps.ca](https://wardbecks
 
 **On the WBSps forum (2006|39 - 2014|47):** [9 topics](FORUM.md): what owners and technicians said about it.
 
+**For sale:** [2 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
+
 <!-- /module data -->
 
 ## Photos
