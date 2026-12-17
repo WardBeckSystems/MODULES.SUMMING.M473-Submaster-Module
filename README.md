@@ -18,6 +18,8 @@ Ward-Beck Systems M473, 1977|10. Wiki page: [M473 on WBSps.ca](https://wardbecks
 
 **For sale:** [2 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 <!-- /module data -->
 
 ## Photos
